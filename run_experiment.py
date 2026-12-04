@@ -34,7 +34,7 @@ def main():
 
     graph = load_dataset(a.dataset)
     graph.standardize(select_lcc=True)
-    ms = a.dataset == 'microsoft_academic'
+    ms = a.dataset in ('ms_academic', 'microsoft_academic')
     alpha = 0.2 if ms else 0.1
     split = {'ntrain_per_class': 20, 'nstopping': 500, 'nknown': 5000 if ms else 1500}
     model_args = {'hiddenunits': [64], 'drop_prob': 0.5,
