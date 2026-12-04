@@ -1,4 +1,6 @@
 numpy
 scipy
-tensorflow>=1.6,<2.0
-pytorch>=1.5
+torch>=1.5
+pandas
+seaborn
+# tensorflow>=1.6,<2.0   # only for the TensorFlow implementation (needs Python<=3.7)

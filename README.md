@@ -15,6 +15,10 @@ Note that the author's name has changed from Johannes Klicpera to Johannes Gaste
 ## Run the code
 The easiest way to get started is by looking at the notebook `simple_example_tensorflow.ipynb` or `simple_example_pytorch.ipynb`. The notebook `reproduce_results.ipynb` shows how to reproduce the results from the paper.
 
+## Reproduce (CPU, PyTorch)
+`pip install -r requirements.txt && pip install -e . && python run_experiment.py --dataset cora_ml --nseeds 20 --niter 1`
+writes `metrics.json` with mean test accuracy (%). Full paper protocol is `--niter 5` (100 runs).
+
 ## Requirements
 The repository uses these packages:
 
